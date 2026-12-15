@@ -7,23 +7,21 @@
 <title>仁科 | Official Site（試作）</title>
 <meta name="robots" content="noindex,nofollow">
 <style>
-:root{--g:#5c5c5c;--gd:#2a2d30;--gdd:#17191b;--t:#007b64;--tl:#2fb99c;--n:#88abff;--w:#eef2f5}
+:root{--g:#5c5c5c;--gd:#3a4a50;--gdd:#2e393e;--t:#007b64;--tl:#2fb99c;--n:#88abff;--w:#eef2f5}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;color:var(--w);line-height:1.85;background:linear-gradient(165deg,var(--gdd) 0%,var(--gd) 38%,#25353a 70%,#173a40 100%);min-height:100vh;overflow-x:hidden}
-html{background:#17191b}
+body{font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;color:var(--w);line-height:1.85;background:linear-gradient(165deg,var(--gdd) 0%,var(--gd) 36%,#3c5a60 68%,#2f6468 100%);min-height:100vh;overflow-x:hidden}
+html{background:#2e393e}
 a{color:var(--n);text-decoration:none}
 img{max-width:100%;display:block}
-header{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 16px;background:rgba(23,25,27,.78);backdrop-filter:blur(10px);border-bottom:1px solid rgba(136,171,255,.18)}
+header{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 16px;background:rgba(46,57,62,.85);backdrop-filter:blur(10px);border-bottom:1px solid rgba(136,171,255,.18)}
 header img{height:26px;width:auto}
 nav{display:flex;gap:16px;font-size:11px;letter-spacing:.12em;overflow-x:auto;scrollbar-width:none}
 @media(max-width:560px){header{gap:8px;padding:8px 10px}header img{height:22px}nav{flex:1;min-width:0;justify-content:space-between;gap:0;font-size:9px;letter-spacing:.03em}}
 nav a{color:var(--w);opacity:.78;white-space:nowrap}nav a:hover{opacity:1;color:var(--n)}
 /* hero */
 .hero{min-height:100svh;position:relative;display:grid;place-items:center;padding:70px 18px 40px;overflow:hidden}
-.hero .ring{position:absolute;width:min(760px,150vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(136,171,255,.22),rgba(0,123,100,.12) 45%,transparent 70%);filter:blur(6px)}
-.hero .mark{position:absolute;width:min(600px,98vw);max-width:none;opacity:.14;animation:spin 120s linear infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
+.hero .ring{position:absolute;width:min(760px,150vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(136,171,255,.3),rgba(47,185,156,.16) 45%,transparent 70%);filter:blur(6px)}
 .hero .in{position:relative;text-align:center;display:flex;flex-direction:column;align-items:center}
 .hero .chara{height:min(62svh,560px);width:auto;filter:drop-shadow(0 0 22px rgba(136,171,255,.35));animation:float 6s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-8px)}}
@@ -39,11 +37,11 @@ nav a{color:var(--w);opacity:.78;white-space:nowrap}nav a:hover{opacity:1;color:
 @keyframes fall{to{transform:translate(24px,110svh) rotate(40deg)}}
 section{max-width:900px;margin:0 auto;padding:72px 20px}
 h2{display:flex;align-items:baseline;gap:12px;font-weight:300;letter-spacing:.32em;font-size:22px}
-h2 small{font-size:11px;letter-spacing:.2em;color:var(--n)}
+h2 small{font-size:12px;letter-spacing:.2em;color:#a9c2ff}
 h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--t),transparent)}
-.lead{font-size:12px;opacity:.7;margin:8px 0 22px}
+.lead{font-size:13px;opacity:.88;margin:8px 0 22px}
 .xw{padding:8px;min-height:120px;overflow:hidden}.xw a.twitter-timeline{font-size:13px;color:var(--tl)}.xl{color:var(--tl);font-size:13px;letter-spacing:.08em;text-decoration:none}
-.card{background:rgba(255,255,255,.055);border:1px solid rgba(136,171,255,.2);border-radius:12px;padding:18px 20px}
+.card{background:rgba(255,255,255,.1);border:1px solid rgba(136,171,255,.32);border-radius:12px;padding:18px 20px}
 /* memo (frame) */
 .memo{position:relative;color:#26343a;background:url(a/frame.webp) center/100% 100% no-repeat;padding:min(11%,70px) min(14%,96px) min(9%,56px) min(11%,80px);min-height:260px;font-size:clamp(12px,2.6vw,14px)}
 .memo ul{list-style:none}
@@ -146,7 +144,7 @@ footer .cr{opacity:.65;margin-top:6px}
 .open .box{display:flex;flex-direction:column;align-items:center;gap:22px;position:relative;transition:transform 1.3s cubic-bezier(.6,0,.2,1),opacity 1s}
 .open.hide .box{transform:scale(3.2);opacity:0}
 .open .mk{position:absolute;left:50%;top:50%;width:min(620px,150vw);margin:calc(min(620px,150vw)/-2) 0 0 calc(min(620px,150vw)/-2);pointer-events:none}
-.open .mk img{width:100%;max-width:none;opacity:0;animation:mkin 2s .2s cubic-bezier(.2,.7,.2,1) forwards,spin 90s 2s linear infinite}
+.open .mk img{width:100%;max-width:none;opacity:0;animation:mkin 2s .2s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes mkin{from{opacity:0;transform:scale(.6) rotate(-60deg);filter:blur(12px)}to{opacity:.3;transform:scale(1) rotate(0);filter:blur(0)}}
 .open .lg{width:min(420px,88vw);opacity:0;clip-path:inset(0 100% 0 0);filter:drop-shadow(0 0 12px rgba(47,185,156,.75));animation:lgin 1.4s 4.5s cubic-bezier(.5,0,.2,1) forwards}
 @keyframes lgin{to{opacity:1;clip-path:inset(0 0 0 0)}}
@@ -247,7 +245,7 @@ body.enter .hint.back{animation:hin .6s .3s forwards}
 <header><img src="a/logo.webp" alt="Nishina"><nav><a href="#news">NEWS</a><a href="#profile">PROFILE</a><a href="#schedule">SCHEDULE</a><a href="#stamp">STAMP</a><a href="#gallery">GALLERY</a><a href="#songs">SONGS</a><a href="#contact">CONTACT</a></nav></header>
 
 <div class="hero" id="top">
-<div class="ring"></div><img class="mark" src="a/mark.webp" alt="">
+<div class="ring"></div>
 <div class="in"><div class="stage"><img class="sign" src="a/logow.webp" alt=""><img class="chara" src="a/hero.webp" alt="仁科"><img class="logo" src="a/title.webp" alt="ウルフヘア仁科"><div class="hint" id="hint"><i></i>TAP</div></div><div class="sub">NISHINA OFFICIAL SITE</div><div class="cat">仁科にしなｯ 🐺💠</div></div>
 <div class="scroll">SCROLL</div>
 </div>
